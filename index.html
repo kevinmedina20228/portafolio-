@@ -3,61 +3,463 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio | Kevin Leandro Medina Acosta</title>
+  <title>Kevin Medina | Creador Digital & Desarrollador Web</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
-    body { background-color: #0f172a; color: #f8fafc; line-height: 1.6; padding: 20px; }
-    .container { max-width: 900px; margin: 0 auto; }
-    header { text-align: center; padding: 50px 20px; background: #1e293b; border-radius: 16px; border: 1px solid #0284c7; margin-bottom: 30px; }
-    header h1 { font-size: 2.2rem; color: #38bdf8; margin-bottom: 8px; }
-    header p { color: #cbd5e1; font-size: 1.1rem; }
-    .badge { display: inline-block; background: #0284c7; color: #fff; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; margin-bottom: 15px; }
-    section { background: #1e293b; padding: 30px; border-radius: 16px; margin-bottom: 25px; border: 1px solid #334155; }
-    h2 { color: #38bdf8; margin-bottom: 15px; font-size: 1.5rem; border-bottom: 1px solid #334155; padding-bottom: 8px; }
-    .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
-    .skill-tag { background: #0f172a; border: 1px solid #38bdf8; color: #38bdf8; padding: 6px 14px; border-radius: 8px; font-size: 0.9rem; }
-    .project-card { background: #0f172a; padding: 20px; border-radius: 12px; border-left: 4px solid #38bdf8; }
-    .project-card h3 { color: #facc15; margin-bottom: 10px; }
-    .btn { display: inline-block; margin-top: 15px; background: #38bdf8; color: #0f172a; text-decoration: none; font-weight: bold; padding: 10px 20px; border-radius: 8px; }
-    .btn:hover { background: #7dd3fc; }
-    footer { text-align: center; color: #94a3b8; font-size: 0.9rem; margin-top: 30px; }
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --navy: #0f172a;
+      --blue: #0284c7;
+      --blue-soft: #e0f2fe;
+      --gold: #d97706;
+      --gold-soft: #fef3c7;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Navegación superior */
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-wrap {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 15px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo-name {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 0.4px;
+    }
+
+    .logo-name span {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Contenedor */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 35px 20px;
+    }
+
+    /* Banner Principal (Presentación de Kevin) */
+    .hero {
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 45px 38px;
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 32px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .avatar-box {
+        margin: 0 auto;
+      }
+    }
+
+    .tag-role {
+      display: inline-block;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin-bottom: 22px;
+    }
+
+    .avatar-box {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.6rem;
+      font-weight: 800;
+      border: 5px solid var(--blue-soft);
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.2);
+    }
+
+    .avatar-box small {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 2px;
+      color: #bae6fd;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 720px) {
+      .btn-group {
+        justify-content: center;
+      }
+    }
+
+    .btn-main {
+      background: var(--blue);
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .btn-main:hover {
+      background: #0369a1;
+    }
+
+    .btn-sec {
+      background: var(--bg);
+      color: var(--navy);
+      border: 1px solid var(--border);
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .btn-sec:hover {
+      background: #e2e8f0;
+    }
+
+    /* Secciones generales */
+    section {
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 36px;
+      border: 1px solid var(--border);
+      margin-bottom: 30px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .sec-title {
+      font-size: 1.55rem;
+      color: var(--navy);
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--bg);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Tarjetas de Sobre Mí */
+    .about-text {
+      color: var(--muted);
+      font-size: 1.03rem;
+      margin-bottom: 22px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .card-info {
+      background: var(--bg);
+      padding: 20px;
+      border-radius: 14px;
+      border-top: 4px solid var(--blue);
+    }
+
+    .card-info h3 {
+      color: var(--navy);
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+    }
+
+    .card-info p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Habilidades */
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .skill {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skill span {
+      background: var(--blue-soft);
+      color: var(--blue);
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    /* Proyecto */
+    .project-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .badge-gold {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .project-card h3 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .p-step {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .p-step h4 {
+      color: var(--blue);
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+    }
+
+    .p-step p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <span class="badge">Incubadora Leancosta · Creador Digital</span>
-      <h1>Kevin Leandro Medina Acosta</h1>
-      <p>Análisis de Negocios · Diseño Visual (UX/UI) · Desarrollo Web</p>
-    </header>
 
-    <section>
-      <h2>Sobre Mí</h2>
-      <p>Soy un creador digital enfocado en transformar ideas y negocios locales en soluciones web reales. Me especializo en diagnosticar lo que necesitan los clientes y construir sitios web claros, responsivos y enfocados en ventas rápidas.</p>
-      <div class="skills">
-        <span class="skill-tag">HTML5</span>
-        <span class="skill-tag">CSS3</span>
-        <span class="skill-tag">JavaScript</span>
-        <span class="skill-tag">Diseño UX/UI</span>
-        <span class="skill-tag">Wix Harmony</span>
-        <span class="skill-tag">Análisis FODA & SMART</span>
+  <!-- Barra Superior -->
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="logo-name">Kevin <span>Medina</span></a>
+      <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Mi Proyecto</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Presentación Principal -->
+    <div class="hero">
+      <div>
+        <span class="tag-role">👋 ¡Hola! Bienvenido a mi portafolio</span>
+        <h1>Soy Kevin Medina</h1>
+        <p>
+          Creador digital y diseñador web enfocado en convertir ideas de negocio en páginas web claras, rápidas y listas para vender. Me especializo en entender qué necesita el cliente y darle solución con diseño y tecnología.
+        </p>
+        <div class="btn-group">
+          <a href="#sobre-mi" class="btn-main">Conoce mi historia</a>
+          <a href="#proyectos" class="btn-sec">Ver mi proyecto web</a>
+        </div>
+      </div>
+      <div class="avatar-box">
+        KM
+        <small>Creador Web</small>
+      </div>
+    </div>
+
+    <!-- Sección: Sobre Mí -->
+    <section id="sobre-mi">
+      <h2 class="sec-title">👤 Sobre mí</h2>
+      <p class="about-text">
+        Mi nombre es <strong>Kevin Leandro Medina Acosta</strong>. Soy un joven creador digital apasionado por la tecnología, el diseño web y los emprendimientos. Durante mi formación en <strong>Crack The Code</strong>, asumí el reto de trabajar de forma independiente como fundador de la incubadora <strong>Leancosta</strong>, encargándome desde cero de analizar el mercado, diseñar la identidad visual y construir la página web oficial de un negocio real.
+      </p>
+      <p class="about-text">
+        Mi filosofía de trabajo es sencilla: una página web no solo debe verse atractiva, sino resolver un problema real en menos de 3 segundos para que cualquier usuario pueda navegar sin enredos desde su celular.
+      </p>
+
+      <div class="grid-3">
+        <div class="card-info">
+          <h3>🎯 Cómo trabajo</h3>
+          <p>Investigo primero al cliente y la competencia (FODA y Buyer Persona) antes de diseñar cada botón y sección de la web.</p>
+        </div>
+        <div class="card-info">
+          <h3>💡 Mis valores</h3>
+          <p>Responsabilidad, creatividad, autonomía para resolver problemas técnicos y mejora continua.</p>
+        </div>
+        <div class="card-info">
+          <h3>🚀 Hacia dónde voy</h3>
+          <p>Quiero seguir creando proyectos digitales, aplicando herramientas de inteligencia artificial y ayudando a negocios locales a crecer en internet.</p>
+        </div>
       </div>
     </section>
 
-    <section>
-      <h2>Proyecto Destacado</h2>
+    <!-- Sección: Habilidades -->
+    <section id="habilidades">
+      <h2 class="sec-title">🛠️ Lo que sé hacer</h2>
+      <div class="skills-list">
+        <div class="skill"><span>HTML / CSS</span> Maquetación y diseño web</div>
+        <div class="skill"><span>JS</span> Interactividad básica web</div>
+        <div class="skill"><span>UX / UI</span> Experiencia de usuario móvil</div>
+        <div class="skill"><span>Wix</span> Creación y publicación web</div>
+        <div class="skill"><span>Estrategia</span> Diagnóstico y metas SMART</div>
+        <div class="skill"><span>GitHub</span> Publicación con GitHub Pages</div>
+      </div>
+    </section>
+
+    <!-- Sección: Proyecto Destacado -->
+    <section id="proyectos">
+      <h2 class="sec-title">💻 Proyecto Destacado</h2>
       <div class="project-card">
+        <span class="badge-gold">Caso de Éxito · Incubadora Leancosta</span>
         <h3>🍦 Leancosta Heladería — "El sabor que siempre te hace feliz"</h3>
-        <p><strong>El Reto:</strong> Crear la presencia digital desde cero para una heladería sin local físico propio, permitiendo que el público joven vea sabores y precios claros y pida sin hacer filas.</p>
-        <p style="margin-top: 10px;"><strong>La Solución:</strong> Página web responsiva con menú visual, navegación optimizada para celulares y botón directo de pedido por WhatsApp.</p>
-        <p style="margin-top: 10px;"><strong>Impacto:</strong> Estrategia diseñada para alcanzar 100 visitas únicas, 50 interacciones y captar 30 clientes potenciales.</p>
-        <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn">Ver Página Web en Vivo →</a>
+        <p style="color: var(--muted);">
+          Creación de identidad visual y plataforma web oficial para un emprendimiento de venta de helados en cono, vaso y copa pensado para jóvenes y familias.
+        </p>
+
+        <div class="project-grid">
+          <div class="p-step">
+            <h4>1. El Problema</h4>
+            <p>El negocio no contaba con local físico propio ni un canal digital donde los clientes pudieran ver sabores y precios claros antes de comprar.</p>
+          </div>
+          <div class="p-step">
+            <h4>2. Mi Solución</h4>
+            <p>Diseñé una web limpia y adaptable a celulares con menú visual, precios claros y botón directo a WhatsApp para pedir sin filas.</p>
+          </div>
+          <div class="p-step">
+            <h4>3. Impacto Buscado</h4>
+            <p>Alcanzar 100 visitas únicas, 50 interacciones y captar una base de 30 clientes potenciales para impulsar la apertura del local físico.</p>
+          </div>
+        </div>
+
+        <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-main">
+          Visitar página web de Leancosta →
+        </a>
+      </div>
+    </section>
+
+    <!-- Sección: Contacto -->
+    <section id="contacto" style="text-align: center;">
+      <h2 class="sec-title" style="justify-content: center;">📩 Conectemos</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 20px auto;">
+        ¿Tienes una idea de negocio o necesitas ayuda para llevar tu emprendimiento a internet? Explora mi trabajo o revisa mi código en GitHub.
+      </p>
+      <div class="btn-group" style="justify-content: center;">
+        <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-main">Ver Web Leancosta</a>
+        <a href="https://github.com/kevinmedina20228" target="_blank" class="btn-sec">Mi perfil en GitHub</a>
       </div>
     </section>
 
     <footer>
-      <p>© 2026 Kevin Leandro Medina Acosta · Portafolio Digital</p>
+      <p>Diseñado y publicado por <strong>Kevin Medina</strong> · 2026</p>
     </footer>
+
   </div>
 </body>
 </html>

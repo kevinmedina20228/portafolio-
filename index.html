@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kevin Leandro Medina Acosta — Portafolio Profesional & Estrategia Digital</title>
+  <title>Kevin Leandro Medina Acosta — Estratega Digital & Desarrollador Web</title>
   <style>
     :root {
       --bg: #f4f4f5;
@@ -28,7 +28,7 @@
     body {
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.68;
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -88,7 +88,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 60px 54px;
+      padding: 64px 56px;
       display: grid;
       grid-template-columns: 1.4fr 0.6fr;
       align-items: center;
@@ -119,7 +119,7 @@
     }
 
     .hero h1 {
-      font-size: 2.75rem;
+      font-size: 2.8rem;
       color: var(--ink);
       font-weight: 800;
       line-height: 1.12;
@@ -274,7 +274,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 46px 54px;
+      padding: 48px 56px;
       margin-bottom: 30px;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
     }
@@ -347,18 +347,9 @@
       margin-bottom: 8px;
     }
 
-    .card-clean p, .card-clean li {
+    .card-clean p {
       font-size: 0.91rem;
       color: var(--muted);
-    }
-
-    .card-clean ul {
-      padding-left: 18px;
-      margin-top: 8px;
-    }
-
-    .card-clean li {
-      margin-bottom: 6px;
     }
 
     /* Habilidades */
@@ -397,12 +388,38 @@
       font-size: 0.88rem;
     }
 
+    /* Propuesta de Valor */
+    .value-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .value-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--ink);
+      padding: 24px;
+      border-radius: 8px;
+    }
+
+    .value-card h3 {
+      font-size: 0.98rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .value-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
     /* Proyecto y Sabores */
     .project-panel {
       border: 1px solid var(--border);
       background: var(--bg);
       border-radius: 10px;
-      padding: 34px;
+      padding: 36px;
       margin-bottom: 24px;
     }
 
@@ -493,32 +510,6 @@
       font-weight: 500;
     }
 
-    /* Valor para el visitante */
-    .value-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-    }
-
-    .value-card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--ink);
-      padding: 22px;
-      border-radius: 8px;
-    }
-
-    .value-card h3 {
-      font-size: 0.98rem;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
-
-    .value-card p {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
     /* Cierre */
     .footer-cta {
       background: var(--ink);
@@ -572,11 +563,11 @@
     <div class="nav-wrap">
       <a href="#" class="brand">Kevin Medina</a>
       <nav>
-        <a href="#sobre-mi">Sobre Mí</a>
-        <a href="#filosofia">Metodología</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#servicios">Qué Aporto</a>
-        <a href="#proyecto">Proyecto Principal</a>
+        <a href="#sobre-mi">Perfil</a>
+        <a href="#metodologia">Metodología</a>
+        <a href="#habilidades">Competencias</a>
+        <a href="#aportes">Qué Aporto</a>
+        <a href="#proyecto">Proyecto</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
@@ -587,10 +578,10 @@
     <!-- Portada Personal -->
     <div class="hero">
       <div>
-        <span class="kicker">Portafolio Profesional · Estratega Digital &amp; Desarrollador Web</span>
+        <span class="kicker">Portafolio Profesional · Estrategia Digital &amp; Desarrollo Web</span>
         <h1>Kevin Leandro Medina Acosta</h1>
         <p>
-          Creador digital, desarrollador frontend y fundador de la incubadora <strong>Leancosta</strong>. Ayudo a convertir ideas de negocio y emprendimientos reales en plataformas web funcionales, claras y orientadas a resultados medibles.
+          Creador digital, desarrollador web frontend y fundador de <strong>Leancosta</strong>. Diseño y construyo plataformas web funcionales que conectan marcas y emprendimientos con sus clientes mediante arquitectura clara, velocidad móvil y enfoque comercial.
         </p>
         <div class="hero-actions">
           <a href="#sobre-mi" class="btn-dark">Conocer Mi Perfil</a>
@@ -608,68 +599,68 @@
       </div>
     </div>
 
-    <!-- 01. Sobre Mí (Información Personal y Trayectoria) -->
+    <!-- 01. Perfil Personal -->
     <section id="sobre-mi">
       <div class="section-top">
-        <span class="section-num">01 / Perfil Personal</span>
-        <h2>Mi Historia como Creador Digital</h2>
+        <span class="section-num">01 / Perfil y Trayectoria</span>
+        <h2>Quién Soy y Mi Enfoque Digital</h2>
       </div>
       <p class="lead-text">
-        Soy <strong>Kevin Leandro Medina Acosta</strong>, desarrollador web, analista digital y fundador de <strong>Leancosta</strong>.
+        Soy <strong>Kevin Leandro Medina Acosta</strong>, desarrollador web, analista digital y fundador de la incubadora <strong>Leancosta</strong>.
       </p>
       <p class="body-text">
-        Mi enfoque en el mundo digital nació con la convicción de construir soluciones reales desde cero asumiendo cada etapa del proceso: investigar el mercado, comprender el comportamiento de las personas, diseñar identidades visuales coherentes y programar sitios web listos para producir resultados. Durante mi formación en <strong>Crack The Code</strong>, lideré de forma autónoma todo el desarrollo estratégico, visual y técnico de <strong>Leancosta Heladería</strong>, un emprendimiento de raíz familiar cuyo nombre surge de mis propias iniciales.
+        Mi trayectoria en el entorno digital se basa en asumir la construcción de proyectos reales de principio a fin: desde la investigación de mercado y la comprensión del comportamiento del usuario, hasta el diseño de identidad visual, estructuración de interfaces y despliegue en producción. Lideré de forma autónoma todo el desarrollo estratégico y web de <strong>Leancosta Heladería</strong>, un proyecto de raíz familiar cuya marca nace de mis propias iniciales.
       </p>
       <p class="body-text" style="margin-bottom: 28px;">
-        A lo largo de este recorrido consolidé una visión práctica de la tecnología: una plataforma web no es solo una vitrina estética, sino una herramienta de negocio diseñada para eliminar fricciones, comunicar valor en segundos y conectar directamente con los clientes.
+        Esta experiencia consolidó mi criterio profesional: una página web no es solo un espacio visual, sino una herramienta de negocio diseñada para comunicar valor en segundos, eliminar fricciones de navegación y convertir visitas en oportunidades reales de crecimiento.
       </p>
 
       <div class="grid-3">
         <div class="card-clean">
-          <h3>Liderazgo Independiente</h3>
-          <p>Experiencia gestionando proyectos completos de manera autónoma: desde el diagnóstico inicial y el análisis competitivo hasta el despliegue final en la web.</p>
+          <h3>Autonomía y Liderazgo</h3>
+          <p>Capacidad comprobada para gestionar proyectos completos de forma independiente, integrando investigación comercial, diseño visual y desarrollo web.</p>
         </div>
         <div class="card-clean">
-          <h3>Principios y Valores</h3>
-          <p>La <strong>responsabilidad</strong>, la <strong>creatividad</strong> y la disciplina técnica son los pilares con los que abordo cada reto profesional y cada línea de código.</p>
+          <h3>Principios Profesionales</h3>
+          <p>La <strong>responsabilidad</strong>, la <strong>creatividad</strong> y el rigor técnico guían cada decisión, asegurando entregas funcionales y bien estructuradas.</p>
         </div>
         <div class="card-clean">
-          <h3>Proyección Profesional</h3>
-          <p>Especialización continua en desarrollo web frontend, diseño de experiencia de usuario (UX/UI) e inteligencia artificial aplicada a negocios digitales.</p>
+          <h3>Proyección a Futuro</h3>
+          <p>Especialización continua en ingeniería frontend, diseño de experiencia de usuario (UX/UI) e inteligencia artificial aplicada a soluciones comerciales.</p>
         </div>
       </div>
     </section>
 
-    <!-- 02. Mi Forma de Trabajar -->
-    <section id="filosofia">
+    <!-- 02. Metodología de Trabajo -->
+    <section id="metodologia">
       <div class="section-top">
-        <span class="section-num">02 / Metodología de Trabajo</span>
-        <h2>Cómo Pienso y Construyo Soluciones</h2>
+        <span class="section-num">02 / Metodología</span>
+        <h2>Cómo Pienso y Ejecuto Cada Proyecto</h2>
       </div>
       <p class="body-text">
-        Cada proyecto que desarrollo sigue un proceso estructurado que combina análisis comercial con ingeniería web:
+        Cada plataforma que diseño responde a un método estructurado que une análisis de negocio con arquitectura web:
       </p>
       <div class="grid-2">
         <div class="card-clean">
-          <h3>1. Diagnóstico y Realidad de Mercado</h3>
-          <p>Antes de diseñar, evalúo el entorno real mediante matrices FODA, estudio de competidores locales y definición de objetivos SMART con métricas y plazos concretos.</p>
+          <h3>1. Diagnóstico y Análisis Competitivo</h3>
+          <p>Antes de diseñar una interfaz, evalúo el entorno real del sector mediante matrices FODA, estudio de competidores locales y definición de metas SMART medibles.</p>
         </div>
         <div class="card-clean">
           <h3>2. Regla de los 3 Segundos (UX Móvil)</h3>
-          <p>Diseño interfaces pensando en la navegación desde dispositivos móviles: jerarquía clara, menús directos, precios transparentes y cero distracciones innecesarias.</p>
+          <p>Diseño interfaces pensadas prioritariamente para dispositivos móviles: jerarquía limpia, menús directos, precios transparentes y lectura inmediata sin saturación.</p>
         </div>
         <div class="card-clean">
           <h3>3. Conversión Directa y Sin Fricción</h3>
-          <p>Conecto la experiencia web con canales inmediatos de atención como WhatsApp, permitiendo que el interés del visitante se transforme en una acción real en un solo clic.</p>
+          <p>Integro el recorrido web con canales inmediatos de contacto como WhatsApp para que el interés del visitante se transforme en acción en un solo clic.</p>
         </div>
         <div class="card-clean">
           <h3>4. Validación y Mejora Continua</h3>
-          <p>Pruebo cada interfaz en escenarios reales, ajusto identidades visuales y optimizo la navegación para asegurar claridad, velocidad y confianza.</p>
+          <p>Pruebo cada interfaz en condiciones reales de uso, ajusto la identidad visual y optimizo la estructura para garantizar velocidad, confianza y claridad.</p>
         </div>
       </div>
     </section>
 
-    <!-- 03. Habilidades Destacadas -->
+    <!-- 03. Competencias -->
     <section id="habilidades">
       <div class="section-top">
         <span class="section-num">03 / Competencias</span>
@@ -684,12 +675,12 @@
         <div class="skill-item">
           <span class="skill-domain">Interactividad Web</span>
           <strong>JavaScript (ES6)</strong>
-          <span>Lógica dinámica para personalización de productos y actualización en tiempo real.</span>
+          <span>Programación de lógica dinámica para personalización de productos y actualización en tiempo real.</span>
         </div>
         <div class="skill-item">
           <span class="skill-domain">Experiencia de Usuario</span>
           <strong>Diseño UX/UI</strong>
-          <span>Arquitectura de información, navegación intuitiva y optimización para móviles.</span>
+          <span>Arquitectura de información, navegación intuitiva y optimización para pantallas móviles.</span>
         </div>
         <div class="skill-item">
           <span class="skill-domain">Despliegue y Control</span>
@@ -699,34 +690,34 @@
         <div class="skill-item">
           <span class="skill-domain">Inteligencia Comercial</span>
           <strong>FODA &amp; Metas SMART</strong>
-          <span>Análisis competitivo, segmentación de clientes y diseño de embudos de captación.</span>
+          <span>Diagnóstico de mercado, benchmarking competitivo y diseño de embudos de captación.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Habilidades Profesionales</span>
+          <span class="skill-domain">Gestión Profesional</span>
           <strong>Autonomía y Resolución</strong>
           <span>Ejecución integral de proyectos, comunicación clara y orientación a resultados.</span>
         </div>
       </div>
     </section>
 
-    <!-- 04. Qué Puedo Aportar a un Proyecto o Equipo -->
-    <section id="servicios">
+    <!-- 04. Propuesta de Valor -->
+    <section id="aportes">
       <div class="section-top">
         <span class="section-num">04 / Propuesta de Valor</span>
-        <h2>Qué Aporto a Emprendimientos y Equipos Digitales</h2>
+        <h2>Qué Aporto a Proyectos y Equipos Digitales</h2>
       </div>
       <div class="value-list">
         <div class="value-card">
-          <h3>Digitalización de Negocios Locales</h3>
-          <p>Transformo ideas o negocios tradicionales sin presencia digital en plataformas web funcionales con catálogos claros y canales de pedido directo.</p>
+          <h3>Digitalización de Negocios Reales</h3>
+          <p>Transformo ideas o negocios locales sin presencia digital en plataformas web funcionales con catálogos claros y canales de pedido directo.</p>
         </div>
         <div class="value-card">
-          <h3>Diseño de Landings y Portafolios</h3>
-          <p>Construyo páginas web rápidas, responsivas y con estética profesional utilizando HTML5, CSS3, JavaScript y alojamiento gratuito en GitHub Pages.</p>
+          <h3>Desarrollo de Portafolios y Sitios Web</h3>
+          <p>Construyo páginas web rápidas, responsivas y con estética ejecutiva utilizando HTML5, CSS3, JavaScript y despliegue en GitHub Pages.</p>
         </div>
         <div class="value-card">
-          <h3>Auditoría UX y Optimización Web</h3>
-          <p>Analizo sitios existentes para detectar fallos de navegación, mejorar la legibilidad móvil y aumentar la tasa de contacto de los visitantes.</p>
+          <h3>Auditoría UX y Optimización de Conversión</h3>
+          <p>Evalúo sitios web existentes para corregir fallos de navegación, mejorar la legibilidad en celular y facilitar la toma de decisión del cliente.</p>
         </div>
       </div>
     </section>
@@ -823,7 +814,7 @@
     </section>
 
     <footer>
-      <p>© 2026 Kevin Leandro Medina Acosta. Portafolio Profesional.</p>
+      <p>© 2026 Kevin Leandro Medina Acosta. Todos los derechos reservados.</p>
     </footer>
 
   </div>

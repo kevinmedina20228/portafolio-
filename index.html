@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kevin Medina — Estratega Digital & Desarrollador Web</title>
+  <title>Kevin Leandro Medina Acosta — Portafolio Profesional & Estrategia Digital</title>
   <style>
     :root {
-      --bg: #f4f4f5;           /* Gris neutro limpio */
-      --surface: #ffffff;      /* Blanco puro */
-      --ink: #09090b;          /* Negro carbón */
-      --ink-secondary: #27272a;/* Gris oscuro ejecutivo */
-      --muted: #52525b;        /* Gris pizarra */
-      --accent: #1d4ed8;       /* Azul cobalto sobrio */
-      --accent-hover: #1e40af;
+      --bg: #f4f4f5;
+      --surface: #ffffff;
+      --ink: #09090b;
+      --ink-soft: #18181b;
+      --text: #27272a;
+      --muted: #52525b;
+      --accent: #1d4ed8;
+      --accent-dark: #1e40af;
       --border: #e4e4e7;
     }
 
@@ -26,12 +27,12 @@
 
     body {
       background-color: var(--bg);
-      color: var(--ink-secondary);
+      color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Barra superior minimalista */
+    /* Barra de Navegación Ejecutiva */
     header {
       background: var(--ink);
       color: #ffffff;
@@ -42,7 +43,7 @@
     }
 
     .nav-wrap {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 18px 24px;
       display: flex;
@@ -56,16 +57,16 @@
       color: #ffffff;
       text-decoration: none;
       font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: 1.5px;
+      font-size: 1rem;
+      letter-spacing: 1.8px;
       text-transform: uppercase;
     }
 
     nav a {
       color: #a1a1aa;
       text-decoration: none;
-      margin-left: 28px;
-      font-size: 0.88rem;
+      margin-left: 24px;
+      font-size: 0.86rem;
       font-weight: 500;
       letter-spacing: 0.3px;
       transition: color 0.2s;
@@ -75,28 +76,28 @@
       color: #ffffff;
     }
 
-    /* Contenedor */
+    /* Contenedor Principal */
     .container {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 48px 20px;
+      padding: 44px 20px;
     }
 
-    /* Portada Ejecutiva */
+    /* Hero Ejecutivo */
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 64px 56px;
+      padding: 60px 54px;
       display: grid;
       grid-template-columns: 1.4fr 0.6fr;
       align-items: center;
-      gap: 48px;
+      gap: 44px;
       margin-bottom: 32px;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 840px) {
       .hero {
         grid-template-columns: 1fr;
         text-align: center;
@@ -110,37 +111,37 @@
     .kicker {
       display: inline-block;
       color: var(--accent);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1.6px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .hero h1 {
-      font-size: 2.85rem;
+      font-size: 2.75rem;
       color: var(--ink);
       font-weight: 800;
       line-height: 1.12;
-      letter-spacing: -1px;
-      margin-bottom: 18px;
+      letter-spacing: -0.9px;
+      margin-bottom: 16px;
     }
 
     .hero p {
-      font-size: 1.06rem;
+      font-size: 1.04rem;
       color: var(--muted);
-      margin-bottom: 32px;
-      max-width: 580px;
+      margin-bottom: 30px;
+      max-width: 600px;
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 840px) {
       .hero p {
         margin-left: auto;
         margin-right: auto;
       }
     }
 
-    /* Monograma KM con animación ejecutiva sutil */
+    /* Monograma KM con animación sobria */
     .monogram-wrap {
       display: flex;
       justify-content: center;
@@ -149,8 +150,8 @@
 
     .km-monogram {
       position: relative;
-      width: 190px;
-      height: 190px;
+      width: 195px;
+      height: 195px;
       border-radius: 50%;
       background: var(--ink);
       display: flex;
@@ -164,7 +165,6 @@
       box-shadow: 0 12px 30px rgba(9, 9, 11, 0.14);
     }
 
-    /* Anillo fino rotativo */
     .km-monogram::after {
       content: "";
       position: absolute;
@@ -178,7 +178,7 @@
 
     .km-monogram:hover {
       transform: translateY(-4px);
-      box-shadow: 0 18px 36px rgba(9, 9, 11, 0.2);
+      box-shadow: 0 18px 36px rgba(9, 9, 11, 0.22);
     }
 
     .km-code {
@@ -195,7 +195,7 @@
     }
 
     .km-divider {
-      width: 32px;
+      width: 34px;
       height: 1px;
       background: #3f3f46;
       margin: 10px 0 8px 0;
@@ -214,21 +214,21 @@
       100% { transform: rotate(360deg); }
     }
 
-    /* Botones sobrios */
+    /* Botones */
     .hero-actions {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
     .btn-dark {
       background: var(--ink);
       color: #ffffff;
-      padding: 13px 26px;
+      padding: 13px 24px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       transition: background 0.2s;
     }
 
@@ -236,21 +236,37 @@
       background: #27272a;
     }
 
-    .btn-light-border {
+    .btn-outline {
       background: var(--surface);
       color: var(--ink);
       border: 1px solid var(--border);
-      padding: 13px 26px;
+      padding: 13px 24px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       transition: border-color 0.2s, background 0.2s;
     }
 
-    .btn-light-border:hover {
+    .btn-outline:hover {
       border-color: var(--ink);
       background: var(--bg);
+    }
+
+    .btn-cobalt {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 13px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+
+    .btn-cobalt:hover {
+      background: var(--accent-dark);
     }
 
     /* Secciones */
@@ -258,25 +274,25 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 48px 56px;
-      margin-bottom: 32px;
+      padding: 46px 54px;
+      margin-bottom: 30px;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 840px) {
       section {
-        padding: 36px 24px;
+        padding: 34px 22px;
       }
     }
 
     .section-top {
-      margin-bottom: 28px;
+      margin-bottom: 26px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 18px;
+      padding-bottom: 16px;
     }
 
     .section-num {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1.5px;
@@ -293,21 +309,27 @@
     }
 
     .lead-text {
-      font-size: 1.06rem;
+      font-size: 1.05rem;
       color: var(--ink);
       font-weight: 500;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .body-text {
       color: var(--muted);
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
 
-    /* Pilares */
+    /* Grids */
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 20px;
     }
 
@@ -319,15 +341,24 @@
     }
 
     .card-clean h3 {
-      font-size: 1rem;
+      font-size: 0.98rem;
       color: var(--ink);
       font-weight: 700;
       margin-bottom: 8px;
     }
 
-    .card-clean p {
-      font-size: 0.92rem;
+    .card-clean p, .card-clean li {
+      font-size: 0.91rem;
       color: var(--muted);
+    }
+
+    .card-clean ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    .card-clean li {
+      margin-bottom: 6px;
     }
 
     /* Competencias */
@@ -371,73 +402,86 @@
       border: 1px solid var(--border);
       background: var(--bg);
       border-radius: 10px;
-      padding: 36px;
+      padding: 34px;
+      margin-bottom: 24px;
     }
 
     .case-meta {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1.2px;
-      color: var(--muted);
-      margin-bottom: 10px;
+      color: var(--accent);
+      margin-bottom: 8px;
       display: block;
     }
 
     .case-box h3 {
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       color: var(--ink);
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
-    .case-desc {
-      color: var(--muted);
-      margin-bottom: 28px;
-    }
-
-    .case-columns {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 18px;
-      margin-bottom: 28px;
-    }
-
-    .case-col {
+    /* Tabla Ejecutiva */
+    .exec-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
       background: var(--surface);
-      border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border);
     }
 
-    .case-col h4 {
-      font-size: 0.82rem;
-      font-weight: 700;
+    .exec-table th, .exec-table td {
+      text-align: left;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    .exec-table th {
+      background: var(--ink);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.8px;
-      color: var(--ink);
-      margin-bottom: 8px;
     }
 
-    .case-col p {
-      font-size: 0.92rem;
-      color: var(--muted);
+    .exec-table tr:last-child td {
+      border-bottom: none;
     }
 
-    .btn-cobalt {
-      display: inline-block;
-      background: var(--accent);
-      color: #ffffff;
-      padding: 13px 26px;
+    /* Métricas SMART */
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 20px;
       border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.92rem;
-      transition: background 0.2s;
     }
 
-    .btn-cobalt:hover {
-      background: var(--accent-hover);
+    .kpi-number {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
     }
 
     /* Cierre */
@@ -445,7 +489,6 @@
       background: var(--ink);
       color: #ffffff;
       border: none;
-      text-align: left;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -461,7 +504,7 @@
 
     .footer-cta p {
       color: #a1a1aa;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
 
     .btn-white {
@@ -471,7 +514,7 @@
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       transition: background 0.2s;
     }
 
@@ -489,7 +532,7 @@
 </head>
 <body>
 
-  <!-- Encabezado -->
+  <!-- Barra de Navegación -->
   <header>
     <div class="nav-wrap">
       <a href="#" class="brand">Kevin Medina</a>
@@ -497,6 +540,7 @@
         <a href="#perfil">Perfil</a>
         <a href="#competencias">Competencias</a>
         <a href="#proyecto">Caso de Estudio</a>
+        <a href="#ingenieria">Ingeniería Web</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
@@ -510,11 +554,11 @@
         <span class="kicker">Portafolio Profesional · Incubadora Leancosta</span>
         <h1>Kevin Leandro Medina Acosta</h1>
         <p>
-          Estratega digital y desarrollador web especializado en estructurar soluciones comerciales en línea mediante diagnóstico de negocio, arquitectura de información (UX/UI) y desarrollo frontend.
+          Estratega digital y desarrollador web especializado en estructurar soluciones comerciales en línea mediante diagnóstico de mercado, arquitectura de información (UX/UI) y desarrollo frontend orientado a conversión.
         </p>
         <div class="hero-actions">
           <a href="#proyecto" class="btn-dark">Ver Caso de Estudio</a>
-          <a href="#perfil" class="btn-light-border">Perfil Profesional</a>
+          <a href="#perfil" class="btn-outline">Trayectoria y Perfil</a>
         </div>
       </div>
 
@@ -528,36 +572,36 @@
       </div>
     </div>
 
-    <!-- Perfil -->
+    <!-- 01. Perfil Profesional -->
     <section id="perfil">
       <div class="section-top">
-        <span class="section-num">01 / Perfil</span>
+        <span class="section-num">01 / Perfil y Trayectoria</span>
         <h2>Resumen Ejecutivo</h2>
       </div>
       <p class="lead-text">
-        Desarrollador web y analista digital enfocado en la creación de plataformas funcionales orientadas a la conversión comercial.
+        Creador digital y desarrollador web enfocado en convertir ideas de negocio en plataformas comerciales funcionales, rápidas y adaptadas a dispositivos móviles.
       </p>
       <p class="body-text">
-        Como fundador de la incubadora <strong>Leancosta</strong> dentro del programa <strong>Crack The Code</strong>, gestioné de forma autónoma todo el ciclo de desarrollo de un producto digital real: desde la investigación de mercado, análisis competitivo y definición del perfil de cliente, hasta el diseño visual, optimización móvil y despliegue en producción del sitio web oficial de <strong>Leancosta Heladería</strong>.
+        Como fundador y único integrante de la incubadora <strong>Leancosta</strong> dentro del programa <strong>Crack The Code</strong>, lideré de forma independiente todo el ciclo de vida de un producto digital real: desde la investigación de campo, análisis FODA y definición del cliente ideal, hasta el diseño visual, optimización de navegación y despliegue en producción del sitio web oficial de <strong>Leancosta Heladería</strong>. Este proceso consolidó mi visión como creador digital: entender que una plataforma web no debe ser solo estética, sino resolver fricciones reales para que el cliente tome acción en segundos.
       </p>
 
       <div class="grid-3">
         <div class="card-clean">
-          <h3>Diagnóstico y Mercado</h3>
-          <p>Evaluación estructurada mediante matrices FODA, análisis de competencia directa y definición de indicadores SMART medibles.</p>
+          <h3>Visión y Valores</h3>
+          <p>Trabajo guiado por la responsabilidad, la creatividad y la autonomía para resolver retos técnicos, llevando cada proyecto desde la planeación hasta su publicación funcional.</p>
         </div>
         <div class="card-clean">
-          <h3>Arquitectura UX/UI</h3>
-          <p>Diseño de interfaces sobrias y responsivas bajo la regla de los 3 segundos para reducir la fricción en dispositivos móviles.</p>
+          <h3>Enfoque Centrado en el Usuario</h3>
+          <p>Aplicación estricta de la regla de los 3 segundos: estructuración clara de contenidos, precios visibles y accesos directos para usuarios móviles.</p>
         </div>
         <div class="card-clean">
-          <h3>Ejecución Autónoma</h3>
-          <p>Gestión integral de proyectos digitales con rigor técnico, responsabilidad y mejora continua basada en pruebas de usuario.</p>
+          <h3>Proyección Profesional</h3>
+          <p>Desarrollo de soluciones web modernas, integración de inteligencia artificial aplicada a negocios y digitalización de emprendimientos locales.</p>
         </div>
       </div>
     </section>
 
-    <!-- Competencias -->
+    <!-- 02. Competencias -->
     <section id="competencias">
       <div class="section-top">
         <span class="section-num">02 / Capacidades</span>
@@ -567,75 +611,159 @@
         <div class="skill-item">
           <span class="skill-domain">Desarrollo Frontend</span>
           <strong>HTML5 & CSS3</strong>
-          <span>Maquetación semántica, sistemas de diseño limpios y adaptación móvil.</span>
+          <span>Maquetación semántica, arquitectura visual limpia, diseño responsivo y componentes comerciales.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Programación</span>
+          <span class="skill-domain">Interactividad</span>
           <strong>JavaScript (ES6)</strong>
-          <span>Lógica interactiva en tiempo real para personalización de pedidos.</span>
+          <span>Lógica dinámica para personalización de productos en tiempo real y actualización de vistas previas.</span>
         </div>
         <div class="skill-item">
           <span class="skill-domain">Experiencia de Usuario</span>
           <strong>Diseño UX/UI</strong>
-          <span>Jerarquía visual clara y optimización de flujos de conversión.</span>
+          <span>Optimización de menús de navegación, jerarquía de lectura y reducción de pasos de compra.</span>
         </div>
         <div class="skill-item">
           <span class="skill-domain">Producción Web</span>
           <strong>Wix Harmony & GitHub</strong>
-          <span>Despliegue en la nube, control de versiones y alojamiento en GitHub Pages.</span>
+          <span>Construcción, pruebas de campo, control de versiones y despliegue en GitHub Pages.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Estrategia Comercial</span>
-          <strong>Análisis FODA & SMART</strong>
-          <span>Benchmarking sectorial y diseño de embudos de captación de clientes.</span>
+          <span class="skill-domain">Inteligencia de Negocio</span>
+          <strong>Análisis FODA & Buyer Persona</strong>
+          <span>Benchmarking competitivo, segmentación de audiencia y definición de métricas SMART.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Gestión</span>
-          <strong>Liderazgo de Proyecto</strong>
-          <span>Planificación, ejecución y validación integral de productos digitales.</span>
+          <span class="skill-domain">Gestión Integral</span>
+          <strong>Liderazgo Autónomo</strong>
+          <span>Ejecución completa de análisis, diseño, validación con usuarios y presentación ejecutiva.</span>
         </div>
       </div>
     </section>
 
-    <!-- Caso de Estudio -->
+    <!-- 03. Caso de Estudio Completo -->
     <section id="proyecto">
       <div class="section-top">
-        <span class="section-num">03 / Caso de Estudio</span>
-        <h2>Leancosta Heladería</h2>
+        <span class="section-num">03 / Caso de Estudio Integral</span>
+        <h2>Leancosta Heladería — "El sabor que siempre te hace feliz"</h2>
       </div>
+
       <div class="case-box">
         <span class="case-meta">Incubadora Leancosta · Proyecto en Producción</span>
-        <h3>Plataforma Web Comercial — Leancosta Heladería</h3>
-        <p class="case-desc">
-          Desarrollo de identidad digital y plataforma web de pedidos para un emprendimiento de comercialización de helados en cono crujiente, vaso y copa, orientado al segmento juvenil y familiar.
+        <h3>Diagnóstico, Estrategia y Solución Comercial</h3>
+        <p class="body-text" style="margin-bottom: 20px;">
+          Desarrollo integral de identidad visual y plataforma web comercial para un emprendimiento de venta de helados servidos por bolas en <strong>cono crujiente tradicional, vaso clásico y copa estrella</strong>, con sabores de alta demanda como <strong>Azul Leancosta (insignia), Chocolate Leancosta, Vainilla Gourmet, Frutos Rojos y Galleta</strong>.
         </p>
 
-        <div class="case-columns">
-          <div class="case-col">
-            <h4>Diagnóstico</h4>
-            <p>Ausencia de punto de venta físico propio y carencia de un canal digital claro frente a competidores locales (Heladería Yoli y Safari Ice) para exhibir productos y precios sin tiempos de espera.</p>
+        <div class="grid-2" style="margin-bottom: 24px;">
+          <div class="card-clean" style="background: #ffffff;">
+            <h3>El Problema Detectado</h3>
+            <p>El emprendimiento no contaba aún con un local físico propio ni con una base de datos estructurada de clientes. Frente a competidores locales establecidos (<strong>Heladería Yoli</strong> y <strong>Heladería Safari Ice</strong>), los consumidores carecían de un canal digital claro para consultar sabores, precios y realizar pedidos rápidos sin filas ni tiempos de espera.</p>
           </div>
-          <div class="case-col">
-            <h4>Solución Técnica</h4>
-            <p>Sitio web responsivo con menú estructurado (Inicio, Menú y Pedidos Online), precios transparentes e integración directa con WhatsApp para cierre inmediato de pedidos.</p>
-          </div>
-          <div class="case-col">
-            <h4>Objetivos SMART</h4>
-            <p>Proyección orientada a lograr 100 visitas únicas y 50 interacciones en 2 meses, junto con la captación de 30 clientes potenciales en 6 semanas para respaldar la apertura del local físico.</p>
+          <div class="card-clean" style="background: #ffffff;">
+            <h3>Segmento y Buyer Persona</h3>
+            <p>Dirigido al público joven, adolescentes y familias. Perfil de referencia: <strong>Luis David Galíndez (16 años, estudiante de 10.° grado)</strong>, usuario móvil habitual que busca rapidez, precios claros y facilidad para pedir helados en cono o vaso desde su teléfono.</p>
           </div>
         </div>
 
-        <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-cobalt">
-          Visitar Sitio Web en Vivo
-        </a>
+        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ink); margin-bottom: 10px;">Objetivos SMART del Proyecto</h4>
+        <div class="metrics-row">
+          <div class="kpi-card">
+            <div class="kpi-number">4 Semanas</div>
+            <div class="kpi-label">Diseño, optimización y publicación del sitio web oficial</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">100 Visitas</div>
+            <div class="kpi-label">Tráfico único proyectado en los primeros 2 meses</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">50 Interacciones</div>
+            <div class="kpi-label">Exploración activa del menú y pedidos por público joven</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-number">30 Clientes</div>
+            <div class="kpi-label">Base de datos captada en 6 semanas para abrir local físico</div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-cobalt">
+            Visitar Sitio Web Oficial en Vivo
+          </a>
+          <a href="https://1drv.ms/p/c/2c1fc55cb2db22e6/IQAJkMW9SDrnQo4zUh4BxlfKAbkbdpPCo719dsYvH_xKX38" target="_blank" class="btn-outline">
+            Ver Presentación Ejecutiva
+          </a>
+        </div>
       </div>
+
+      <!-- Análisis FODA resumido -->
+      <div class="grid-2">
+        <div class="card-clean">
+          <h3>Fortalezas y Oportunidades</h3>
+          <ul>
+            <li><strong>Identidad visual atractiva:</strong> Paleta en tonos azul y negro que genera confianza y modernidad.</li>
+            <li><strong>Canal digital directo:</strong> Conexión inmediata con WhatsApp para cerrar pedidos sin fricción.</li>
+            <li><strong>Expansión comercial:</strong> Generación de ingresos y base de clientes para consolidar el punto físico.</li>
+          </ul>
+        </div>
+        <div class="card-clean">
+          <h3>Retos Superados (Debilidades y Amenazas)</h3>
+          <ul>
+            <li><strong>Captación de datos:</strong> Implementación de registro web para construir la base de clientes desde cero.</li>
+            <li><strong>Diferenciación competitiva:</strong> Agilidad móvil y claridad de precios frente a heladerías tradicionales del sector.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Ingeniería y Optimización UX -->
+    <section id="ingenieria">
+      <div class="section-top">
+        <span class="section-num">04 / Ingeniería y Optimización UX</span>
+        <h2>Evolución Técnica de la Plataforma</h2>
+      </div>
+      <p class="body-text" style="margin-bottom: 18px;">
+        Durante las fases de prueba y optimización, el sitio evolucionó de una página informativa básica a una herramienta comercial optimizada para dispositivos móviles:
+      </p>
+
+      <table class="exec-table">
+        <thead>
+          <tr>
+            <th>Implementación Técnica</th>
+            <th>Tecnología</th>
+            <th>Impacto en la Experiencia del Usuario</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Navegación Superior Optimizada</strong></td>
+            <td>UX / Arquitectura</td>
+            <td>Reorganización del menú principal (Inicio, Menú y Pedidos Online) para acceso inmediato en menos de 3 segundos desde celular.</td>
+          </tr>
+          <tr>
+            <td><strong>Catálogo Visual y Precios Claros</strong></td>
+            <td>HTML5 / CSS3</td>
+            <td>Presentación transparente de sabores y formatos en cono y vaso, eliminando dudas antes de la compra.</td>
+          </tr>
+          <tr>
+            <td><strong>Armador Interactivo de Helados</strong></td>
+            <td>JavaScript (ES6)</td>
+            <td>Personalización dinámica de sabores, presentación y toppings en tiempo real antes de confirmar el pedido.</td>
+          </tr>
+          <tr>
+            <td><strong>Conversión Directa a WhatsApp</strong></td>
+            <td>HTML / Integración</td>
+            <td>Botón visible de pedido inmediato que evita filas y conecta directamente con la atención del negocio.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <!-- Cierre -->
     <section id="contacto" class="footer-cta">
       <div>
         <h2>Contacto y Repositorios</h2>
-        <p>Consulta el despliegue en vivo de Leancosta Heladería o revisa el código fuente en GitHub.</p>
+        <p>Explora el despliegue en producción de Leancosta Heladería o revisa mis proyectos en GitHub.</p>
       </div>
       <div class="hero-actions">
         <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-white">Web Leancosta</a>
@@ -650,4 +778,3 @@
   </div>
 </body>
 </html>
-      background: linear-gradient(180deg, var(--

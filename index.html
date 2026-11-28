@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kevin Leandro Medina Acosta — Portafolio Profesional & Estrategia Digital</title>
+  <title>Kevin Leandro Medina Acosta — Portafolio Personal</title>
   <style>
     :root {
       --bg: #f4f4f5;
@@ -28,7 +28,7 @@
     body {
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.68;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -65,7 +65,7 @@
     nav a {
       color: #a1a1aa;
       text-decoration: none;
-      margin-left: 22px;
+      margin-left: 24px;
       font-size: 0.86rem;
       font-weight: 500;
       letter-spacing: 0.3px;
@@ -128,10 +128,10 @@
     }
 
     .hero p {
-      font-size: 1.04rem;
+      font-size: 1.05rem;
       color: var(--muted);
       margin-bottom: 30px;
-      max-width: 600px;
+      max-width: 610px;
     }
 
     @media (max-width: 840px) {
@@ -141,7 +141,7 @@
       }
     }
 
-    /* Monograma KM con animación sobria */
+    /* Monograma KM con animación ejecutiva */
     .monogram-wrap {
       display: flex;
       justify-content: center;
@@ -309,7 +309,7 @@
     }
 
     .lead-text {
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       color: var(--ink);
       font-weight: 500;
       margin-bottom: 14px;
@@ -317,7 +317,7 @@
 
     .body-text {
       color: var(--muted);
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     /* Grids */
@@ -361,7 +361,7 @@
       margin-bottom: 6px;
     }
 
-    /* Competencias */
+    /* Habilidades */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -397,12 +397,37 @@
       font-size: 0.88rem;
     }
 
-    /* Catálogo de Sabores */
+    /* Proyecto y Sabores */
+    .project-panel {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 34px;
+      margin-bottom: 24px;
+    }
+
+    .project-meta {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .project-panel h3 {
+      font-size: 1.45rem;
+      color: var(--ink);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
     .flavors-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
     }
 
     .flavor-card {
@@ -410,7 +435,7 @@
       border: 1px solid var(--border);
       border-top: 3px solid var(--ink);
       border-radius: 8px;
-      padding: 20px;
+      padding: 18px;
     }
 
     .flavor-card.signature {
@@ -418,7 +443,7 @@
     }
 
     .flavor-tag {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1px;
@@ -429,70 +454,13 @@
 
     .flavor-card h4 {
       color: var(--ink);
-      font-size: 1.02rem;
-      margin-bottom: 6px;
+      font-size: 0.98rem;
+      margin-bottom: 5px;
     }
 
     .flavor-card p {
       color: var(--muted);
-      font-size: 0.89rem;
-    }
-
-    /* Caso de Estudio */
-    .case-box {
-      border: 1px solid var(--border);
-      background: var(--bg);
-      border-radius: 10px;
-      padding: 34px;
-      margin-bottom: 24px;
-    }
-
-    .case-meta {
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      color: var(--accent);
-      margin-bottom: 8px;
-      display: block;
-    }
-
-    .case-box h3 {
-      font-size: 1.45rem;
-      color: var(--ink);
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    /* Tabla Ejecutiva */
-    .exec-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 16px;
-      background: var(--surface);
-      border-radius: 8px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-
-    .exec-table th, .exec-table td {
-      text-align: left;
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.9rem;
-    }
-
-    .exec-table th {
-      background: var(--ink);
-      color: #ffffff;
-      font-weight: 600;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-    }
-
-    .exec-table tr:last-child td {
-      border-bottom: none;
+      font-size: 0.87rem;
     }
 
     /* Métricas SMART */
@@ -578,11 +546,10 @@
     <div class="nav-wrap">
       <a href="#" class="brand">Kevin Medina</a>
       <nav>
-        <a href="#perfil">Perfil</a>
-        <a href="#competencias">Competencias</a>
-        <a href="#proyecto">Caso de Estudio</a>
-        <a href="#catalogo">Catálogo y Sabores</a>
-        <a href="#ingenieria">Ingeniería Web</a>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#filosofia">Mi Forma de Trabajar</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyecto">Proyecto Principal</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </div>
@@ -590,17 +557,17 @@
 
   <div class="container">
 
-    <!-- Portada -->
+    <!-- Portada Personal -->
     <div class="hero">
       <div>
-        <span class="kicker">Portafolio Profesional · Incubadora Leancosta</span>
+        <span class="kicker">Portafolio Personal · Creador Digital</span>
         <h1>Kevin Leandro Medina Acosta</h1>
         <p>
-          Estratega digital y desarrollador web especializado en estructurar soluciones comerciales en línea mediante diagnóstico de mercado, arquitectura de información (UX/UI) y desarrollo frontend orientado a conversión.
+          Desarrollador web, diseñador de experiencias digitales (UX/UI) y fundador de la incubadora <strong>Leancosta</strong>. Transformo ideas y emprendimientos reales en plataformas web claras, funcionales y orientadas a resultados.
         </p>
         <div class="hero-actions">
-          <a href="#proyecto" class="btn-dark">Ver Caso de Estudio</a>
-          <a href="#perfil" class="btn-outline">Trayectoria y Perfil</a>
+          <a href="#sobre-mi" class="btn-dark">Conocer Más Sobre Mí</a>
+          <a href="#proyecto" class="btn-outline">Ver Mi Proyecto Web</a>
         </div>
       </div>
 
@@ -614,105 +581,157 @@
       </div>
     </div>
 
-    <!-- 01. Perfil Profesional -->
-    <section id="perfil">
+    <!-- 01. Sobre Mí (Información Personal y Trayectoria) -->
+    <section id="sobre-mi">
       <div class="section-top">
-        <span class="section-num">01 / Perfil y Trayectoria</span>
-        <h2>Resumen Ejecutivo</h2>
+        <span class="section-num">01 / Quién Soy</span>
+        <h2>Mi Historia como Creador Digital</h2>
       </div>
       <p class="lead-text">
-        Creador digital y desarrollador web enfocado en convertir ideas de negocio en plataformas comerciales funcionales, rápidas y adaptadas a dispositivos móviles.
+        Soy <strong>Kevin Leandro Medina Acosta</strong>, estudiante, emprendedor digital y fundador de la incubadora <strong>Leancosta</strong>.
       </p>
       <p class="body-text">
-        Como fundador e integrante único de la incubadora <strong>Leancosta</strong> dentro del programa <strong>Crack The Code</strong>, lideré de forma independiente todo el ciclo de vida de un producto digital real: desde la investigación de campo, análisis FODA y definición del segmento de mercado, hasta el diseño de identidad visual, refinamiento de marca, optimización de navegación y despliegue en producción del sitio web oficial de <strong>Leancosta Heladería</strong>. Este proceso consolidó mi criterio como creador digital: entender que una plataforma web no debe ser solo estética, sino resolver fricciones reales para que el cliente tome acción en segundos.
+        Mi camino en el mundo digital comenzó con el objetivo de construir proyectos reales desde cero asumiendo cada etapa del proceso: investigar el mercado, comprender lo que buscan las personas, diseñar la identidad visual y programar plataformas web funcionales. Durante mi formación en <strong>Crack The Code</strong>, trabajé de forma independiente liderando el análisis, diseño visual y desarrollo web de <strong>Leancosta Heladería</strong>, un proyecto nacido en un entorno familiar emprendedor cuyo nombre surge de mis propias iniciales.
+      </p>
+      <p class="body-text" style="margin-bottom: 28px;">
+        Esta experiencia me permitió descubrir mi vocación por la tecnología, el diseño web y la creación de negocios digitales: aprendí que una página web bien estructurada no solo comunica una marca, sino que resuelve necesidades reales de los clientes y abre nuevas oportunidades de crecimiento.
       </p>
 
       <div class="grid-3">
         <div class="card-clean">
-          <h3>Historia e Identidad de Marca</h3>
-          <p>El nombre <strong>Leancosta</strong> nace de las iniciales de su creador, impulsado por una visión emprendedora y familiar. Su lema, <em>"El sabor que siempre te hace feliz"</em>, busca transmitir bienestar, frescura y acogida tanto al navegar en la web como al disfrutar el producto.</p>
+          <h3>Rol y Liderazgo Independiente</h3>
+          <p>Capacidad para asumir de manera autónoma la planificación, investigación de campo, diseño visual y publicación web de un proyecto completo de principio a fin.</p>
         </div>
         <div class="card-clean">
-          <h3>Valores y Compromiso</h3>
-          <p>Trabajo guiado por la responsabilidad, la creatividad y la autonomía para resolver retos técnicos, llevando cada proyecto desde la planeación estratégica hasta su publicación funcional en la web.</p>
+          <h3>Valores Personales</h3>
+          <p>La <strong>responsabilidad</strong>, la <strong>creatividad</strong> y la perseverancia son los pilares con los que abordo cada reto técnico y cada proyecto que construyo.</p>
         </div>
         <div class="card-clean">
-          <h3>Proyección Profesional</h3>
-          <p>Desarrollo de soluciones web modernas, integración de inteligencia artificial aplicada a negocios y digitalización de emprendimientos locales para potenciar sus ventas.</p>
+          <h3>Visión a Futuro</h3>
+          <p>Seguir especializándome en desarrollo web, diseño digital e inteligencia artificial aplicada para impulsar negocios reales y crear soluciones tecnológicas propias.</p>
         </div>
       </div>
     </section>
 
-    <!-- 02. Competencias -->
-    <section id="competencias">
+    <!-- 02. Mi Forma de Trabajar -->
+    <section id="filosofia">
       <div class="section-top">
-        <span class="section-num">02 / Capacidades</span>
-        <h2>Competencias Técnicas y Estratégicas</h2>
+        <span class="section-num">02 / Metodología Personal</span>
+        <h2>Cómo Pienso y Construyo Proyectos</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card-clean">
+          <h3>1. Diagnóstico Antes del Diseño</h3>
+          <p>Antes de escribir código o elegir colores, analizo el entorno real: estudio la competencia local, detecto qué problemas tienen los clientes y defino objetivos medibles (SMART) para que cada proyecto tenga un propósito claro.</p>
+        </div>
+        <div class="card-clean">
+          <h3>2. Claridad en 3 Segundos</h3>
+          <p>Diseño interfaces pensando en quien navega desde su celular: menús limpios, información directa, precios transparentes y botones de acción inmediatos para evitar cualquier confusión o pérdida de tiempo.</p>
+        </div>
+        <div class="card-clean">
+          <h3>3. Soluciones Prácticas y Reales</h3>
+          <p>Me enfoco en conectar la tecnología con las necesidades cotidianas, integrando herramientas web modernas con canales directos de comunicación como WhatsApp para agilizar procesos.</p>
+        </div>
+        <div class="card-clean">
+          <h3>4. Aprendizaje Continuo</h3>
+          <p>Cada proyecto es una oportunidad para probar nuevas herramientas, corregir errores en caliente y elevar el estándar profesional de mi trabajo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Habilidades Destacadas -->
+    <section id="habilidades">
+      <div class="section-top">
+        <span class="section-num">03 / Competencias</span>
+        <h2>Habilidades Técnicas y Personales</h2>
       </div>
       <div class="skills-grid">
         <div class="skill-item">
-          <span class="skill-domain">Desarrollo Frontend</span>
+          <span class="skill-domain">Desarrollo Web</span>
           <strong>HTML5 & CSS3</strong>
-          <span>Maquetación semántica, arquitectura visual limpia, diseño responsivo y componentes comerciales.</span>
+          <span>Estructuración semántica, maquetación limpia, diseño responsivo y estilos visuales profesionales.</span>
         </div>
         <div class="skill-item">
           <span class="skill-domain">Interactividad</span>
           <strong>JavaScript (ES6)</strong>
-          <span>Lógica dinámica para personalización de productos en tiempo real y actualización de vistas previas.</span>
+          <span>Programación de funciones dinámicas e interactividad en tiempo real para el usuario.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Experiencia de Usuario</span>
-          <strong>Diseño UX/UI</strong>
-          <span>Optimización de menús de navegación, jerarquía de lectura y reducción de pasos de compra.</span>
+          <span class="skill-domain">Diseño Digital</span>
+          <strong>Experiencia de Usuario (UX/UI)</strong>
+          <span>Organización de menús, jerarquía visual y diseño pensado para dispositivos móviles.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Producción Web</span>
+          <span class="skill-domain">Herramientas</span>
           <strong>Wix Harmony & GitHub</strong>
-          <span>Construcción, pruebas de campo, control de versiones y despliegue en GitHub Pages.</span>
+          <span>Creación de sitios comerciales, control de repositorios y publicación en GitHub Pages.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Inteligencia de Negocio</span>
-          <strong>Análisis FODA & SMART</strong>
-          <span>Benchmarking competitivo, segmentación de audiencia y definición de métricas comerciales.</span>
+          <span class="skill-domain">Estrategia</span>
+          <strong>Análisis FODA & Metas SMART</strong>
+          <span>Diagnóstico de mercado, estudio de competencia y definición de indicadores de crecimiento.</span>
         </div>
         <div class="skill-item">
-          <span class="skill-domain">Gestión Integral</span>
-          <strong>Liderazgo Autónomo</strong>
-          <span>Ejecución completa de análisis, diseño, validación con usuarios y presentación ejecutiva.</span>
+          <span class="skill-domain">Habilidades Blandas</span>
+          <strong>Autonomía y Creatividad</strong>
+          <span>Resolución independiente de problemas, comunicación clara y orientación a resultados.</span>
         </div>
       </div>
     </section>
 
-    <!-- 03. Caso de Estudio Completo -->
+    <!-- 04. Proyecto Destacado -->
     <section id="proyecto">
       <div class="section-top">
-        <span class="section-num">03 / Caso de Estudio Integral</span>
+        <span class="section-num">04 / Mi Proyecto Principal</span>
         <h2>Leancosta Heladería — "El sabor que siempre te hace feliz"</h2>
       </div>
 
-      <div class="case-box">
-        <span class="case-meta">Incubadora Leancosta · Proyecto en Producción</span>
-        <h3>Diagnóstico, Estrategia y Solución Comercial</h3>
-        <p class="body-text" style="margin-bottom: 20px;">
-          Desarrollo integral de identidad visual y plataforma web comercial para un emprendimiento dedicado a la venta de helados por bolas servidos en presentaciones prácticas y modernas, orientado al público joven, adolescentes y familias.
+      <div class="project-panel">
+        <span class="project-meta">Incubadora Leancosta · Creado por Kevin Medina</span>
+        <h3>Plataforma Web Oficial y Catálogo Comercial</h3>
+        <p class="body-text" style="margin-bottom: 18px;">
+          Proyecto desarrollado integralmente por mí para el lanzamiento digital de <strong>Leancosta Heladería</strong>, un emprendimiento dedicado a la venta de helados servidos por bolas en <strong>Cono Crujiente Tradicional, Vaso Clásico Leancosta y Copa Estrella (Star Cup)</strong>. Frente a competidores locales como <em>Heladería Yoli</em> y <em>Heladería Safari Ice</em>, diseñé una plataforma web propia para exhibir sabores, precios claros y recibir pedidos directos por WhatsApp sin filas mientras consolidamos la apertura de nuestro local físico.
         </p>
 
-        <div class="grid-2" style="margin-bottom: 24px;">
-          <div class="card-clean" style="background: #ffffff;">
-            <h3>El Problema Detectado</h3>
-            <p>El emprendimiento no contaba aún con un local físico propio ni con una base de datos estructurada de clientes. Frente a competidores locales establecidos (<strong>Heladería Yoli</strong> y <strong>Heladería Safari Ice</strong>), los consumidores carecían de un canal digital claro para consultar sabores, precios y realizar pedidos rápidos sin filas ni tiempos de espera.</p>
+        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ink); margin-bottom: 8px;">Sabores Ofrecidos en la Plataforma</h4>
+        <div class="flavors-grid">
+          <div class="flavor-card signature">
+            <span class="flavor-tag">Sabor Insignia</span>
+            <h4>Azul Leancosta</h4>
+            <p>Sabor exclusivo de la marca para servir por bolas, diseñado para destacar nuestra identidad visual.</p>
           </div>
-          <div class="card-clean" style="background: #ffffff;">
-            <h3>Audiencia y Propuesta de Valor</h3>
-            <p>Dirigido a jóvenes, adolescentes y familias que buscan rapidez, precios claros y comodidad desde el celular. La web conecta el menú visual directamente con WhatsApp para cerrar pedidos en un solo clic, eliminando la espera y validando la demanda antes de abrir el punto físico.</p>
+          <div class="flavor-card">
+            <span class="flavor-tag">Clásico Intenso</span>
+            <h4>Chocolate Leancosta</h4>
+            <p>Helado cremoso de intenso sabor a chocolate con chispas, ideal para cono crujiente o copa.</p>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-tag">Favorito Tradicional</span>
+            <h4>Vainilla Gourmet</h4>
+            <p>Textura suave y cremosa de vainilla clásica, versátil para combinar con cualquier salsa o topping.</p>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-tag">Línea Frutal</span>
+            <h4>Frutos Rojos &amp; Crema</h4>
+            <p>Combinación refrescante y dulce con un toque ácido natural, servida fresca al instante.</p>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-tag">Alta Demanda</span>
+            <h4>Galleta / Cookies &amp; Cream</h4>
+            <p>Mezcla cremosa con trozos de galleta crujiente, uno de los sabores favoritos del público joven.</p>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-tag">Tradicional</span>
+            <h4>Arequipe / Dulce de Leche</h4>
+            <p>Sabor dulce tradicional de amplia aceptación familiar, disponible en todas las presentaciones.</p>
           </div>
         </div>
 
-        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ink); margin-bottom: 10px;">Objetivos SMART del Proyecto</h4>
+        <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--ink); margin-bottom: 10px;">Metas SMART Definidas para el Negocio</h4>
         <div class="metrics-row">
           <div class="kpi-card">
             <div class="kpi-number">4 Semanas</div>
-            <div class="kpi-label">Diseño, optimización y publicación del sitio web oficial</div>
+            <div class="kpi-label">Diseño y publicación del sitio web oficial</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-number">100 Visitas</div>
@@ -720,7 +739,7 @@
           </div>
           <div class="kpi-card">
             <div class="kpi-number">50 Interacciones</div>
-            <div class="kpi-label">Exploración activa del menú y pedidos por público joven</div>
+            <div class="kpi-label">Exploración activa del menú y pedidos en línea</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-number">30 Clientes</div>
@@ -730,149 +749,20 @@
 
         <div class="hero-actions">
           <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-cobalt">
-            Visitar Sitio Web Oficial en Vivo
+            Visitar Web de Leancosta Heladería
           </a>
           <a href="https://1drv.ms/p/c/2c1fc55cb2db22e6/IQAJkMW9SDrnQo4zUh4BxlfKAbkbdpPCo719dsYvH_xKX38" target="_blank" class="btn-outline">
-            Ver Presentación Ejecutiva
+            Ver Presentación del Proyecto
           </a>
         </div>
       </div>
-
-      <!-- Análisis FODA -->
-      <div class="grid-2">
-        <div class="card-clean">
-          <h3>Fortalezas y Oportunidades</h3>
-          <ul>
-            <li><strong>Identidad visual atractiva:</strong> Paleta en tonos azul y negro que genera confianza, acogida y modernidad.</li>
-            <li><strong>Canal digital directo:</strong> Conexión inmediata con WhatsApp para cerrar pedidos sin fricción.</li>
-            <li><strong>Expansión comercial:</strong> Generación de empleo local, aumento de ingresos y consolidación de un punto físico propio.</li>
-          </ul>
-        </div>
-        <div class="card-clean">
-          <h3>Retos Superados (Debilidades y Amenazas)</h3>
-          <ul>
-            <li><strong>Captación de datos:</strong> Implementación de registro web para construir la base de clientes desde cero.</li>
-            <li><strong>Diferenciación competitiva:</strong> Agilidad móvil y claridad de precios frente a heladerías tradicionales del sector.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04. Catálogo Oficial y Sabores de la Página -->
-    <section id="catalogo">
-      <div class="section-top">
-        <span class="section-num">04 / Oferta Comercial en Web</span>
-        <h2>Catálogo de Sabores y Formatos Disponibles</h2>
-      </div>
-      <p class="body-text" style="margin-bottom: 22px;">
-        Selección de sabores de alta rotación ofrecidos en la plataforma web de <strong>Leancosta Heladería</strong>, disponibles para servir frescos por bolas en <strong>Cono Crujiente Tradicional, Vaso Clásico Leancosta y Copa Estrella (Star Cup)</strong> con toppings (chispas de chocolate, jarabe, mermelada, maní y galleta):
-      </p>
-
-      <div class="flavors-grid">
-        <div class="flavor-card signature">
-          <span class="flavor-tag">Sabor Insignia</span>
-          <h4>Azul Leancosta</h4>
-          <p>Sabor exclusivo y representativo de la marca en presentación para servir por bolas, diseñado para destacar la identidad visual del negocio.</p>
-        </div>
-        <div class="flavor-card">
-          <span class="flavor-tag">Clásico Intenso</span>
-          <h4>Chocolate Leancosta</h4>
-          <p>Helado cremoso de intenso sabor a chocolate con chispas, ideal para combinar en cono crujiente o copa especial.</p>
-        </div>
-        <div class="flavor-card">
-          <span class="flavor-tag">Favorito Tradicional</span>
-          <h4>Vainilla Gourmet</h4>
-          <p>Textura cremosa y suave de vainilla clásica, versátil para acompañar con cualquier salsa o cobertura en barquillo o vaso.</p>
-        </div>
-        <div class="flavor-card">
-          <span class="flavor-tag">Línea Frutal</span>
-          <h4>Frutos Rojos &amp; Crema</h4>
-          <p>Combinación refrescante y dulce con un toque ácido natural, conservada para servir fresca al instante.</p>
-        </div>
-        <div class="flavor-card">
-          <span class="flavor-tag">Alta Demanda Juvenil</span>
-          <h4>Galleta / Cookies &amp; Cream</h4>
-          <p>Mezcla cremosa con trozos de galleta crujiente, uno de los sabores más solicitados por el público joven y adolescente.</p>
-        </div>
-        <div class="flavor-card">
-          <span class="flavor-tag">Dulce Tradicional</span>
-          <h4>Arequipe / Dulce de Leche</h4>
-          <p>Sabor tradicional cremoso y dulce de amplia aceptación familiar, disponible en todas las presentaciones del menú.</p>
-        </div>
-      </div>
-
-      <table class="exec-table">
-        <thead>
-          <tr>
-            <th>Formato / Presentación</th>
-            <th>Descripción Comercial</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Cono Crujiente Tradicional</strong></td>
-            <td>Barquillón crujiente horneado servido con 1, 2 o 3 bolas de helado y cobertura a elección.</td>
-          </tr>
-          <tr>
-            <td><strong>Vaso Clásico Leancosta</strong></td>
-            <td>Envase práctico e ideal para disfrutar porciones de helado con toppings al instante.</td>
-          </tr>
-          <tr>
-            <td><strong>Copa Estrella (Star Cup)</strong></td>
-            <td>Presentación especial para combinar múltiples bolas de helado con salsas, chispas y galleta.</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <!-- 05. Ingeniería y Optimización UX -->
-    <section id="ingenieria">
-      <div class="section-top">
-        <span class="section-num">05 / Ingeniería y Optimización UX</span>
-        <h2>Evolución Técnica de la Plataforma</h2>
-      </div>
-      <p class="body-text" style="margin-bottom: 18px;">
-        Durante las fases de prueba, diseño visual y optimización, el sitio evolucionó de una página informativa básica a una herramienta comercial optimizada para dispositivos móviles:
-      </p>
-
-      <table class="exec-table">
-        <thead>
-          <tr>
-            <th>Implementación Técnica</th>
-            <th>Área / Tecnología</th>
-            <th>Impacto en la Experiencia del Usuario</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Navegación Superior Optimizada</strong></td>
-            <td>UX / Arquitectura</td>
-            <td>Reorganización del menú principal (Inicio, Menú y Pedidos Online) para acceso inmediato en menos de 3 segundos desde celular.</td>
-          </tr>
-          <tr>
-            <td><strong>Identidad y Refinamiento de Marca</strong></td>
-            <td>Diseño Visual</td>
-            <td>Ajuste cromático a tonos azul y negro equilibrados y depuración del logotipo circular para proyectar profesionalismo y buena lectura.</td>
-          </tr>
-          <tr>
-            <td><strong>Armador Interactivo de Helados</strong></td>
-            <td>JavaScript (ES6)</td>
-            <td>Personalización dinámica de sabores, presentación (cono/vaso) y toppings en tiempo real antes de confirmar el pedido.</td>
-          </tr>
-          <tr>
-            <td><strong>Conversión Directa a WhatsApp</strong></td>
-            <td>HTML5 / CSS3</td>
-            <td>Botón visible de pedido inmediato que evita filas y conecta directamente con la atención del negocio.</td>
-          </tr>
-        </tbody>
-      </table>
     </section>
 
     <!-- Cierre -->
     <section id="contacto" class="footer-cta">
       <div>
-        <h2>Contacto y Repositorios</h2>
-        <p>Explora el despliegue en producción de Leancosta Heladería o revisa mis proyectos en GitHub.</p>
+        <h2>Kevin Leandro Medina Acosta</h2>
+        <p>Explora mis proyectos publicados en vivo o revisa mi perfil y repositorios en GitHub.</p>
       </div>
       <div class="hero-actions">
         <a href="https://kevinmedina20228.wixsite.com/leancosta" target="_blank" class="btn-white">Web Leancosta</a>
@@ -881,7 +771,7 @@
     </section>
 
     <footer>
-      <p>© 2026 Kevin Leandro Medina Acosta. Todos los derechos reservados.</p>
+      <p>© 2026 Kevin Leandro Medina Acosta. Portafolio Personal.</p>
     </footer>
 
   </div>
